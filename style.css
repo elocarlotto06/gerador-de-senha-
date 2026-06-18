@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+    --branco:white;
+    --cor-de-fundo:#FDF4AF;
+    --fundo-senha:#A5E9DD;
+    --fundo-texto:#6FBEB2;
+    --borda:#34908B;
+    --roboto: "Roboto", sans-serif;
+
+}
+*{
+    font-weight: 400;
+
+}
+body{
+    color:var(--branco);
+    background-color:var(--cor-de-fundo) ;
+    font-family: var(--roboto);
+}
